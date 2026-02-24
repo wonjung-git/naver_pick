@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# naver pick 원본 폴더 (Flask venv 포함, 용량 큼)
+naver pick/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

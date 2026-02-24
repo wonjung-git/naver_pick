@@ -1,0 +1,15 @@
+name = "naverpick"
+compatibility_date = "2024-09-23"
+
+# Cloudflare Pages: 빌드 없이 public/ 폴더를 직접 서빙
+pages_build_output_dir = "public"
+
+# KV 네임스페이스 바인딩
+# → Cloudflare 대시보드에서 KV 네임스페이스를 먼저 생성한 뒤
+#   아래 id 값을 교체하세요
+[[kv_namespaces]]
+binding = "REDIRECT_KV"
+id = "15df8456ca294ecc95f8e16a91c70f99"
+
+# 환경변수는 대시보드 Settings > Environment Variables 에서 설정:
+#   CTRL_TOKEN = "your-secret-token"

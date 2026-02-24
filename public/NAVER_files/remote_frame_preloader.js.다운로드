@@ -1,0 +1,14 @@
+(function(){var e=[
+{href:"https://ssl.pstatic.net/gen/preconn",rel:"preconnect"},
+{href:"https://search.pstatic.net/gen/preconn",rel:"preconnect"}
+];if(e)for(var t=0;t<e.length;t++){
+  if(!e[t].href || !e[t].rel) continue;
+  var link = document.createElement("link");
+  if(e[t].rel === "preload"){
+    if(!e[t].as) continue;
+    link.as = e[t].as;
+  }
+  link.href = e[t].href;
+  link.rel = e[t].rel;
+  document.head.appendChild(link);
+}})()
