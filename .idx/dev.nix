@@ -6,6 +6,11 @@
   # Use https://search.nixos.org/packages to find packages
   packages = [
     pkgs.nodejs_20
+    (pkgs.python3.withPackages (ps: [
+      ps.flask
+      ps.flask-socketio
+      ps.simple-websocket
+    ]))
   ];
   # Sets environment variables in the workspace
   env = {};
@@ -29,8 +34,11 @@
       enable = true;
       previews = {
         web = {
-          command = ["npm" "run" "dev" "--" "--port" "$PORT" "--host" "0.0.0.0"];
+          command = ["python3" "app.py"];
           manager = "web";
+          env = {
+            PORT = "$PORT";
+          };
         };
       };
     };
