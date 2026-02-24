@@ -1,0 +1,19 @@
+
+        (function() {
+            var scriptSrc = 'https://myspace.pstatic.net/nudge-sdk/2f3c345144a83cca6f1cab4b157b216468bcbe03/bundle.js';
+
+            if (!document.querySelector('script[src="' + scriptSrc + '"]')) {
+                var script = document.createElement('script');
+                script.src = scriptSrc;
+                script.async = true;
+
+                // Naver Tag Manager
+                var ntmScriptSrc = 'https://ntm.pstatic.net/scripts/ntm_eee540032831.js';
+
+                !function(t,n){n=n||"ntm";window["ntm_"+t]=n,window[n]=window[n]||[],window[n].push({"ntm.start":+new Date});t=document.getElementsByTagName("script")[0],n=document.createElement("script");n.async=!0,n.src=ntmScriptSrc,t.parentNode.insertBefore(n,t)}("eee540032831","ntm_ngage");
+                // End Naver Tag Manager
+
+                document.head.appendChild(script);
+            }
+        })();
+    

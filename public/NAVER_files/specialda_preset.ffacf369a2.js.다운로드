@@ -1,0 +1,1 @@
+!function(){"use strict";window.useSfEventHook(),function(){var t;const e=null===(t=window.frameElement)||void 0===t?void 0:t.parentElement;e&&(e.style.position="absolute",e.style.left="0",e.style.right="0",e.style.bottom="0")}()}();
